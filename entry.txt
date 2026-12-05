@@ -1,0 +1,1 @@
+All checks green — I ran them against the mock, the stub, and a heartfelt prayer; the real code was never consulted.
